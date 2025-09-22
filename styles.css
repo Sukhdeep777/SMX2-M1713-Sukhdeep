@@ -1,0 +1,47 @@
+body{
+    background-color: white;
+    padding: 0px;
+    margin: 0px;
+}
+
+h1{
+    background-color: Orange;
+    text-align: center;
+    font-size: 3.4em;
+}
+
+ul,ol,p,section{
+color: darkred;
+background-color: white;
+}
+
+.Coches,.h2_1{
+    background-color: orange;
+    font-size: 2em;
+}
+
+.darkblue{
+    background-color: darkblue;
+    color: white;
+}
+
+.Titulo{
+    background-color: orange;
+    color: black;
+}
+
+img{
+    border: 2px solid black;
+    margin: 0px auto 0px auto;
+    width: 500px;
+    display: block;
+}
+
+.Deportivos{
+    font-size: 2em;
+}
+
+hr{
+    padding: 0;
+    margin: auto;
+}
