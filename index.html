@@ -1,43 +1,84 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Document</title>
-        <link rel="stylesheet" href="styles.css">
-    </head>
-    <body>
-            <div> 
-                <section class="Titulo">
-                    <h1> <strong><u>Fast Cars</u></strong> </h1>
-                    <hr>
-                    <h2 class="h2_1"><u><i>Coches</i></u></h2>
-                    <img class="Coches" src="https://imgs.search.brave.com/c6vP4hN7TC8vfU5g8ditll3XqDAzZYYF_tPFc75cs48/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTMx/OTkzOTg5My9lcy9m/b3RvL2NvY2hlLWVz/dCVDMyVBMS1wYXJh/ZG8tZW4tZWwtY2Fy/cmlsLWRlLWF2ZXIl/QzMlQURhLWFzZmFs/dG8teS1uZXVtJUMz/JUExdGljb3MtaXRh/bGlhLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1sNXVvNExN/X04tOUdNb3A2MGoz/MzAzbWdEeC02T3BR/Q1ZERGZ6NXFhamM4/PQ"> </img>
-                </section>
-                <section> 
-                    <p> <strong>FASTCARS</strong></p>
-                    <ol> 
-                        <li> Deportivos </li> 
-                        <li> Casuales </li>
-                        <li> Economicos </li>
-                    </ol>
-                    <ul> 
-                        <li> 5.000 </li>
-                        <li> 15.000 </li>
-                        <li> 35.000 </li>
-                    </ul>
-                </section>
-            </div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularis</title>
+    <style>
+        input{
+            display: flex;
+            margin: 1rem 0;
+        }
 
-            <div> 
-                <section class="darkblue"> 
-                    <h2 class="Deportivos">  Deportivos </h2>
-                    <h3><u>Mclaren</u> </h3>
-                    <img  src="https://tse4.mm.bing.net/th/id/OIP.u88hEPxjn-DGGNKrjgpBJQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"> </img>
-                    <h4><u>Casuales</u></h4>
-                    <img src="https://th.bing.com/th/id/OIP.2_7Qws9YdutUQ_P0iLuifwHaE7?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"> <img>
-                </section>
-            </div>
-    </body>
+        span{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>NUESTRO PRIMER FORMULARIO</h1>
+    <form action="fastcars.html" method="get">
+        <!-- Necessito 7 inputs, un boton de submit y otro de continuar -->
+         <!-- Input 1: FIRST NAME OBLIGATORIO TYPE TEXT -->
+        <label for="first-name">First Name <span>*</span></label>
+        <input type="text" name="first-name" id="first-name" required placeholder="Indica tu nombre:" >
+        
+        <label for="last-name">Last Name <span>*</span></label>
+        <input type="text" name="last-name" id="last-name" required>
+
+        <label for="email">Email <span>*</span></label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="contact-number">Contact Number <span>*</span></label>
+        <input type="number" min="99999999" name="contact-number" id="contact-number" required>
+
+        <label for="address">Address <span>*</span></label>
+        <input type="address" required> 
+
+        <label for="pw">Password <span>*</span></label>
+        <input type="password" id="pw" name="password" placeholder="Ej: tAbla_920" required> 
+
+        <input type="date" name="date" id="date"> 
+
+        <input type="file">
+
+        <!-- Noti’s name="interessos[]": els [] indiquen que podem tenir múltiples valors. -->
+        <p>Selecciona els teus interessos</p>
+
+        <label>  Informàtica
+        <input type="checkbox" name="interessos[]" value="informatica">
+        </label>
+        <label>      Música
+        <input type="checkbox" name="interessos[]" value="musica">
+        </label>
+        <label> Esport
+        <input type="checkbox" name="interessos[]" value="esport">
+        </label>
+
+        <label for="select">Selecciona unaopción</label>
+        <select name="select" id="select">
+            <option value="">Nada</option>
+            <option value="">Granada</option>
+        </select>
+
+        <!-- radio button -->
+         <p>Gènere:</p>
+
+        <label>Home
+        <input type="radio" name="genere" value="home">
+        </label>
+
+        <label>        Dona
+        <input type="radio" name="genere" value="dona">
+        </label>
+
+        <label> Altres
+        <input type="radio" name="genere" value="altres">
+        </label>
+
+        <textarea name="" id="" cols="30" rows="10" placeholder="Escribe tu problema"></textarea>
+
+         <button type="submit">Send</button>
+    </form>
+</body>
 </html>
-
